@@ -72,7 +72,7 @@
             "format": "double"
           },
           "count": {
-            "type": "string",
+            "type": "integer",
             "format": "int64"
           }
         }

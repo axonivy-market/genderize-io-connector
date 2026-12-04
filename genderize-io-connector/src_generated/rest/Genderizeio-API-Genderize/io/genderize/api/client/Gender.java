@@ -22,7 +22,8 @@ import com.fasterxml.jackson.annotation.JsonValue;
  * Gender
  */
 
-@jakarta.annotation.Generated(value = "io.swagger.codegen.v3.generators.java.JavaClientCodegen", date = "2021-12-03T14:54:09.962074800+01:00[Europe/Berlin]")
+@jakarta.annotation.Generated(value = "com.axonivy.ivy.tool.openapi.codegen.OpenApiCodegen$1", date = "2026-12-04T02:10:52.579182173Z[Etc/UTC]")
+
 public class Gender {
   @JsonProperty("name")
   private String name = null;
@@ -34,7 +35,7 @@ public class Gender {
   private Double probability = null;
 
   @JsonProperty("count")
-  private String count = null;
+  private Long count = null;
 
   public Gender name(String name) {
     this.name = name;
@@ -87,7 +88,7 @@ public class Gender {
     this.probability = probability;
   }
 
-  public Gender count(String count) {
+  public Gender count(Long count) {
     this.count = count;
     return this;
   }
@@ -96,11 +97,11 @@ public class Gender {
    * Get count
    * @return count
   **/
-  public String getCount() {
+  public Long getCount() {
     return count;
   }
 
-  public void setCount(String count) {
+  public void setCount(Long count) {
     this.count = count;
   }
 
